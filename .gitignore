@@ -1,0 +1,5 @@
+# Compilados
+*.class
+
+# IDE
+.vscode/
